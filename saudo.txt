@@ -1,1 +1,1 @@
-ola mundo!
+Ola! Este e o meu ficheiro de saudo. Estou aprendendo a traballar con Git. 
